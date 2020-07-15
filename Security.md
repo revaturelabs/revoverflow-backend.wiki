@@ -12,6 +12,7 @@ Requiring endpoint authorities is accomplished using the @PreAuthorize("hasAutho
 ```java
 @GetMapping("/{id}")
 @PreAuthorize("hasAuthority('user')")
-public User getUserById(@PathVariable int id) {```
+public User getUserById(@PathVariable int id) {
+```
 
 
