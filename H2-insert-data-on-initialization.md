@@ -13,4 +13,5 @@ Notes:
 * Feel free to add your own custom data. Just make sure for the sake of consistency you make your own SQL files for anything you want to add, and put them in the h2-sql folder. DO NOT MODIFY THE SQL FILES ALREADY IN PLACE.
 
 Known Issues:
+
 Column constraint not null may give you some issues if you try to alter tables, especially when using foreign keys.
