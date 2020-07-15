@@ -4,3 +4,4 @@ Welcome to the revoverflow-backend wiki!
 
 * [H2: Console Access](https://github.com/revaturelabs/revoverflow-backend/wiki/H2-Console-Access)
 * [H2: insert data on initialization](https://github.com/revaturelabs/revoverflow-backend/wiki/H2-insert-data-on-initialization)
+* [Security](https://github.com/revaturelabs/revoverflow-backend/wiki/Security)
