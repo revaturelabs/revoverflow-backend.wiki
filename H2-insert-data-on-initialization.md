@@ -7,6 +7,7 @@ Setting up tables and data:
 2. Copy the entire file, and paste it into the H2 console.
 3. Select all of the sql queries you just pasted into the console, then press the 'Run Selected' above it.
 ![h2-console-create-table](https://i.imgur.com/mCS64K6.png){:height="50%" width="50%"}
+<img src="https://i.imgur.com/mCS64K6.png" width="50%" height="50%">
 4. Next, open the corresponding sql file (open data.sql if you pasted the schema.sql file, or open the dml.sql file if you pasted the ddl.sql file).
 5. Repeat steps 2 & 3 with data.sql or ddl.sql, make sure that ALL THE CODE INSIDE THE H2 CONSOLE IS HIGHLIGHTED BEFORE PRESSING RUN SELECTED OR YOU WILL GET AN ERROR.
 
