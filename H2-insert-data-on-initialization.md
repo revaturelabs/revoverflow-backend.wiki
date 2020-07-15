@@ -1,5 +1,7 @@
 Once you've accessed the H2 console on your browser, you should be able to create tables and insert dummy data.
 
+Setting up tables and data:
+
 1. Open the schema or ddl SQL file in the h2-sql.
 2. Copy the entire file, and paste it into the H2 console.
 3. Select all of the sql queries you just pasted into the console, then press the 'Run Selected' above it.
