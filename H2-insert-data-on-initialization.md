@@ -2,7 +2,7 @@ Once you've accessed the H2 console on your browser, you should be able to creat
 
 Setting up tables and data:
 
-1. Open the schema or ddl SQL file in the revoverflow-backend/src/main/resources/h2-sql/.
+1. Open the schema or ddl SQL file in the revoverflow-backend/src/main/resources/h2-sql/ directory.
 2. Copy the entire file, and paste it into the H2 console.
 
 <img src="https://i.imgur.com/0UZAemN.jpg" width="75%" height="75%">
