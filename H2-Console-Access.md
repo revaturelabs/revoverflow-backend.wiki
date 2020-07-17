@@ -14,6 +14,4 @@ JDBC URL: jdbc:h2:file:C:/data/test
 
 User Name: sa
 
-Password: password
-
 Leave the other fields as is and click the 'Test Connection' button. If the test is successful, go ahead and click 'Connect'
