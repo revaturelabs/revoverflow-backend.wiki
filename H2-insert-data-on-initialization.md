@@ -21,7 +21,7 @@ Make sure you highlight everything before press the button, you should see the o
 Notes:
 * The schema.sql and data.sql files are solely for messing around with. If you want to experiment with SQL queries, these are the files you want to use.
 * The ddl.sql and dml.sql files are for the actual dummy data you can use to test the application with.
-* You should only have to run the sequence above once for each data set. Only repeat the steps if you want to reset your tables.
+* You should only have to run the ddl.sql/schema.sql file once to create the tables. You will have to re-insert the data from the dml.sql/data.sql file every time you restart the server.
 * Feel free to add your own custom data. Just make sure for the sake of consistency you make your own SQL files for anything you want to add, and put them in the h2-sql folder. DO NOT MODIFY THE SQL FILES ALREADY IN PLACE.
 
 Known Issues:
