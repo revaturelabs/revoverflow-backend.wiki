@@ -8,4 +8,10 @@ You should see the following window in your browswer:
 ![h2 console](https://i.imgur.com/4CvCJOW.png)
 
 ### 3.
-Leave username and password field the way they are and click the 'Test Connection' button. If successful, go ahead and click 'Connect'
+Enter the following into the corresponding fields:
+
+JDBC URL: jdbc:h2:file:C:/data/test
+User Name: sa
+Password: password
+
+Leave the other fields as is and click the 'Test Connection' button. If the test is successful, go ahead and click 'Connect'
