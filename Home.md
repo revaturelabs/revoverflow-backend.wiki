@@ -10,3 +10,4 @@ Welcome to the revoverflow-backend wiki!
 * [Bugs](https://github.com/revaturelabs/revoverflow-backend/wiki/Application-bugs)
 * [Prospective Features](https://github.com/revaturelabs/revoverflow-backend/wiki/Prospective-Features)
 * [Swagger API Documentation](https://github.com/revaturelabs/revoverflow-backend/wiki/Swagger-API-Documentation)
+* [API Project Standards](https://github.com/revaturelabs/revoverflow-backend/wiki/ReadMe-or-API-Project-Standards)
