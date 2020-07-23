@@ -1,4 +1,4 @@
-Application Bugs and recommendations<br /><br />
+Application bug fixes with recommendations<br /><br />
 
 **Endpoints:**<br /><br />
 
