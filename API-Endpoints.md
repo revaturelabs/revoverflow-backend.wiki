@@ -2,22 +2,22 @@ List of current application endpoints:<br /><br />
 
 GetQuestionsByUserId   
 ```
-Full description here
+write full description what endpoints do and how there used Here
 ```
 
 GetRecentQuestions  
 ```
-Full description here
+write full description what endpoints do and how there used Here
 ```
 
 GetAnswersByUserId   
 ```
-Full description here
+write full description what endpoints do and how there used Here
 ```
 
 GetUnconfirmedQuestions 
 ```
-Full description here
+write full description what endpoints do and how there used Here
 ```
 
 GetUserInformationByUserId 
@@ -52,7 +52,7 @@ Full description here
 
 Login
 ```
-Full description here
+write full description what endpoints do and how there used Here
 ```
 
 UpdateQuestionAcceptedAnswerId 
