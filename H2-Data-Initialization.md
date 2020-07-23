@@ -22,6 +22,6 @@ Make sure you highlight all contents of the SQL file
 * You can insert your own data into the H2 database using the H2 console on your web browser (localhost:8080/h2-console).
 * The way the datasource url is configured in the application.properties file right now has it so that the database is being stored in the C drive in a folder called 'test'. If you're a Mac or Linux user, you'll have to remove the 'C:' file from the url in the properties file.
 
-Known Issues:
+### Known Issues:
 
 * Column constraint not null may give you some issues if you try to alter tables, especially when using foreign keys.
