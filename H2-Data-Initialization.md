@@ -15,9 +15,7 @@ Make sure you highlight all contents of the SQL file
 
 4. If you created the tables using the ddl.sql file you can insert the data using the dml.sql file. Otherwise you're good to go.
 ### Note:
-Do not use the data.sql file in the resources package(src/main/resources), as that's used for initializing the user data and will run automatically when the server starts up. Just use the users on that table, do not add any more users in the data.sql file, any other SQL file, or through the H2 console.
-
-Notes:
+* Do not use the data.sql file in the resources package(src/main/resources), as that's used for initializing the user data and will run automatically when the server starts up. Just use the users on that table, do not add any more users in the data.sql file, any other SQL file, or through the H2 console.
 * The schema.sql is solely for messing around with. If you want to experiment with SQL queries, this is the file you want to use.
 * You should only have to run the ddl.sql/schema.sql file once to create the tables.
 * You can insert your own data into the H2 database using the H2 console on your web browser (localhost:8080/h2-console).
