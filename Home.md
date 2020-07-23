@@ -8,3 +8,4 @@ Welcome to the revoverflow-backend wiki!
 * [API Endpoints](https://github.com/revaturelabs/revoverflow-backend/wiki/API-Endpoints)
 * [JUnit Testing](https://github.com/revaturelabs/revoverflow-backend/wiki/Testing)
 * [Bugs](https://github.com/revaturelabs/revoverflow-backend/wiki/Application-bugs)
+* [Prospective Features](https://github.com/revaturelabs/revoverflow-backend/wiki/Prospective-Features)
