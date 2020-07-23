@@ -5,6 +5,6 @@ Filler text here<br /><br />
 
 Test Controllers:<br /><br />
 
-Controller Name here<br />
+**Controller Name here**<br />
 Instructions here:
 1. option here
