@@ -1,7 +1,8 @@
 List of current application endpoints:
+```
 * GetQuestionsByUserId   
 ```
-_Full description here_
+Full description here
 ```
 
 * GetRecentQuestions  
