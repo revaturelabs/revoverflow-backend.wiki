@@ -2,7 +2,7 @@ Once you've accessed the H2 console on your browser, you should be able to creat
 
 Setting up tables and data:
 
-1. Open the schema or ddl SQL file in the revoverflow-backend/src/main/resources/h2-sql/ directory.
+1. Open the schema or ddl.sql file in the revoverflow-backend/src/main/resources/h2-sql directory.
 2. Copy the entire file, and paste it into the H2 console.
 
 <img src="https://i.imgur.com/0UZAemN.jpg" width="75%" height="75%">
@@ -13,16 +13,16 @@ Make sure you highlight all contents of the SQL file
 
 <img src="https://i.imgur.com/mCS64K6.png" width="75%" height="75%">
 
-Make sure you highlight everything before press the button, you should see the output below the console
-
-4. Next, open the corresponding sql file (open data.sql if you pasted the schema.sql file, or open the dml.sql file if you pasted the ddl.sql file).
-5. Repeat steps 2 & 3 with data.sql or ddl.sql, make sure that ALL THE CODE INSIDE THE H2 CONSOLE IS HIGHLIGHTED BEFORE PRESSING RUN SELECTED OR YOU WILL GET AN ERROR.
+4. If you created the tables using the ddl.sql file you can insert the data using the ddl.sql file. Otherwise you're good to go.
+### Note:
+Do not use the data.sql file in the resources package, as that's used for initializing the user data and will run automatically when the server starts up.
 
 Notes:
-* The schema.sql and data.sql files are solely for messing around with. If you want to experiment with SQL queries, these are the files you want to use.
-* The ddl.sql and dml.sql files are for the actual dummy data you can use to test the application with.
-* You should only have to run the ddl.sql/schema.sql file once to create the tables. You will have to re-insert the data from the dml.sql/data.sql file every time you restart the server.
-* Feel free to add your own custom data. Just make sure for the sake of consistency you make your own SQL files for anything you want to add, and put them in the h2-sql folder. DO NOT MODIFY THE SQL FILES ALREADY IN PLACE.
+* The schema.sql is solely for messing around with. If you want to experiment with SQL queries, this is the file you want to use.
+* You should only have to run the ddl.sql/schema.sql file once to create the tables.
+* You can insert your own data into the H2 database using the H2 console on your web browser (localhost:8080/h2-console).
+* You can store your queries in separate sql files, PLEASE DO NOT MESS WITH THE SQL FILES IN PLACE.
+* The way the datasource url is configured in the application.properties file right now has it so that the database is being stored in the C drive in a folder called 'test'. If you're a Mac or Linux user, you'll have to remove the 'C:' file from the url in the properties file.
 
 Known Issues:
 
