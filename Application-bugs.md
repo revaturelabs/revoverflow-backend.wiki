@@ -13,18 +13,3 @@ description here<br /><br />
 endpoint here:<br />
 description here<br /><br />
 
-**Client topics here:**<br /><br />
-endpoint here:<br />
-description here<br /><br />
-
-**Client topics here:**<br /><br />
-endpoint here:<br />
-description here<br /><br />
-
-**Client topics here:**<br /><br />
-endpoint here:<br />
-description here<br /><br />
-
-**Client topics here:**<br /><br />
-endpoint here:<br />
-description here<br /><br />
