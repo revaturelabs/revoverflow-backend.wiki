@@ -2,22 +2,22 @@ List of current application endpoints:<br /><br />
 
 GetQuestionsByUserId   
 ```
-write full description what endpoints do and how there used Here
+Full description here
 ```
 
 GetRecentQuestions  
 ```
-write full description what endpoints do and how there used Here
+Full description here
 ```
 
 GetAnswersByUserId   
 ```
-write full description what endpoints do and how there used Here
+Full description here
 ```
 
 GetUnconfirmedQuestions 
 ```
-write full description what endpoints do and how there used Here
+Full description here
 ```
 
 GetUserInformationByUserId 
@@ -42,17 +42,17 @@ Full description here
 
 PostQuestion
 ```
-Full description here
+This method is able to create new question posts. It can also update an existing question post when a user is attempting to update it. Spring automatically searches for a matching existing ID first to determine which method to use. The ID does not need to be explicitly provided.
 ```
 
 PostAnswer 
 ```
-Full description here
+This method is able to create new answer posts. It can also update an existing answer post when a user is attempting to update it. Spring automatically searches for a matching existing ID first to determine which method to use. The ID does not need to be explicitly provided.
 ```
 
 Login
 ```
-write full description what endpoints do and how there used Here
+Full description here
 ```
 
 UpdateQuestionAcceptedAnswerId 
