@@ -7,3 +7,4 @@ Welcome to the revoverflow-backend wiki!
 * [Spring Security using JWTs](https://github.com/revaturelabs/revoverflow-backend/wiki/Security)
 * [API Endpoints](https://github.com/revaturelabs/revoverflow-backend/wiki/API-Endpoints)
 * [Testing](https://github.com/revaturelabs/revoverflow-backend/wiki/Testing)
+* [Bugs](https://github.com/revaturelabs/revoverflow-backend/wiki/Application-bugs)
