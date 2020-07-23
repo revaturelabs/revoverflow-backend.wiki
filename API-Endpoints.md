@@ -7,60 +7,60 @@ List of current application endpoints:
 
 * GetRecentQuestions  
 ```
-Full description here
+-Full description here
 ```
 
 * GetAnswersByUserId   
 ```
-Full description here
+-Full description here
 ```
 
 * GetUnconfirmedQuestions 
 ```
-Full description here
+-Full description here
 ```
 
 * GetUserInformationByUserId 
 ```
-Full description here
+-Full description here
 ```
 
 * GetQuestionByQuestionId 
 ```
-Full description here
+-Full description here
 ```
 
 * GetAnswersByQuestionId 
 ```
-Full description here
+-Full description here
 ```
 
 * GetAnswerByAnswerId 
 ```
-Full description here
+-Full description here
 ```
 
 * PostQuestion
 ```
-Full description here
+-Full description here
 ```
 
 * PostAnswer 
 ```
-Full description here
+-Full description here
 ```
 
 * Login
 ```
-Full description here
+-Full description here
 ```
 
 * UpdateQuestionAcceptedAnswerId 
 ```
-Full description here
+-Full description here
 ```
 
 * UpdateQuestionStatus
 ```
-Full description here
+-Full description here
 ```
