@@ -42,12 +42,18 @@ Full description here
 
 PostQuestion
 ```
-This method is able to create new question posts. It can also update an existing question post when a user is attempting to update it. Spring automatically searches for a matching existing ID first to determine which method to use. The ID does not need to be explicitly provided.
+This method is able to create new question posts.
+It can also update an existing question post when a user is attempting to update it.
+Spring automatically searches for a matching existing ID first to determine which method to use.
+The ID does not need to be explicitly provided.
 ```
 
 PostAnswer 
 ```
-This method is able to create new answer posts. It can also update an existing answer post when a user is attempting to update it. Spring automatically searches for a matching existing ID first to determine which method to use. The ID does not need to be explicitly provided.
+This method is able to create new answer posts.
+It can also update an existing answer post when a user is attempting to update it.
+Spring automatically searches for a matching existing ID first to determine which method to use.
+The ID does not need to be explicitly provided.
 ```
 
 Login
