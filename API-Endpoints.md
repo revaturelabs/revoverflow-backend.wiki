@@ -2,10 +2,10 @@ List of current application endpoints:
 
  GetQuestionsByUserId   
 ```
-* Full description here
+Full description here
 ```
 
-* GetRecentQuestions  
+GetRecentQuestions  
 ```
 -Full description here
 ```
