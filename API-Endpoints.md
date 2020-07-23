@@ -1,4 +1,4 @@
-List of current application endpoints: <br />
+List of current application endpoints:<br /><br />
 
 GetQuestionsByUserId   
 ```
