@@ -1,6 +1,5 @@
 List of current application endpoints:
-
-
+&nbsp;
  GetQuestionsByUserId   
 ```
 Full description here
