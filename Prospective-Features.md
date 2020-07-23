@@ -1,10 +1,10 @@
 Future API implementations
 
-Topic Here:
+Topic Here:<br />
 full description here with details<br /><br />
 
-Topic Here:
+Topic Here:<br />
 full description here with details<br /><br />
 
-Up Votes:
+Up Votes:<br />
 full description here with details<br /><br />
