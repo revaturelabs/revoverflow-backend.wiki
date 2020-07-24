@@ -17,7 +17,7 @@ JWT: Secret: ${env.secret}
 
 Where env.secret is an environment variable in the production environment.
 
-LoginController :  <br /><br />
+**LoginController**
 ```
 @Value(“${JWT.Secret}”)
 private String secret;
