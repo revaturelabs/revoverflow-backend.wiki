@@ -52,8 +52,6 @@ LoginController :
 @Value(“${JWT.Secret}”)
 private String secret;
 
-Currently there are two environment variables in the application.yml file that need to be injected from the production environment.
-
 
 Wireframes:
 ERD:
