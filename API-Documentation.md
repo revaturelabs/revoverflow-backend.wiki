@@ -28,8 +28,4 @@ firstName-string
 lastName-string
 ```
 
-
-
-
-Wireframes:
-ERD:
+**ERD:** <br />
