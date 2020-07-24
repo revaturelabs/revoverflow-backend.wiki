@@ -40,6 +40,14 @@ GetAnswerByAnswerId
 Full description here
 ```
 
+GetUserById 
+```
+For this API Endpoint, the User Repository will find the User by their ID. 
+The Optional object takes the User Entity as a cast to search if there is a user
+by that ID. If the User is present, then it will return the user and retrieve the 
+RSS points as well. If the User is not present, then null will be returned. 
+```
+
 PostQuestion
 ```
 This method is able to create new question posts.
@@ -56,9 +64,12 @@ Spring automatically searches for a matching existing ID first to determine whic
 The ID does not need to be explicitly provided.
 ```
 
-Login
+LoginUser
 ```
-Full description here
+This API endpoint logins in the User from the (RSS) Revature Swag Shop Account Service
+that would return the login user to the home page of the RSS. This will
+also allow the user to be able to access the RevOverflow web application
+as well. 
 ```
 
 UpdateQuestionAcceptedAnswerId 
