@@ -10,4 +10,4 @@ Welcome to the revoverflow-backend wiki!
 * [JUnit Testing](https://github.com/revaturelabs/revoverflow-backend/wiki/Testing)
 * [Bugs](https://github.com/revaturelabs/revoverflow-backend/wiki/Application-bugs)
 * [Prospective Features](https://github.com/revaturelabs/revoverflow-backend/wiki/Prospective-Features)
-* [Swagger API Documentation](https://github.com/revaturelabs/revoverflow-backend/wiki/Swagger-API-Documentation)
+* [API Documentation](https://github.com/revaturelabs/revoverflow-backend/wiki/API-Documentation)
