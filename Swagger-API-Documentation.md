@@ -52,29 +52,3 @@ lastName-string
 
 Wireframes:
 ERD:
-
-Asana Board:
-https://app.asana.com/0/home/1184073714371731
-Asana Board:
-https://app.asana.com/0/home/1184073714371731
-
-Revature Swag Shop is HOSTED, please leverage the following URL's to interact with it
-- Jenkins:  http://ec2-34-203-75-254.compute-1.amazonaws.com:8080/jenkins
-- Angular Application:  http://ec2-34-203-75-254.compute-1.amazonaws.com:9000
-- Account Service:  http://ec2-34-203-75-254.compute-1.amazonaws.com:10001
-- Cart Service:  http://ec2-34-203-75-254.compute-1.amazonaws.com:10002
-- Evaluation Service:  http://ec2-34-203-75-254.compute-1.amazonaws.com:10000
-- Inventory Service:  http://ec2-34-203-75-254.compute-1.amazonaws.com:10003
-WG
-Willliam GentryYesterday at 9:21am
-Credentials to log into the Angular Application:
-- admin@rss.com / Password123!
-- user@rss.com / Password123!
-WG
-Willliam GentryYesterday at 9:22am
-Github Repositories:
-- Frontend: https://github.com/revaturelabs/rss-frontend
-- Account Service: https://github.com/revaturelabs/rss-account-service
-- Evaluation Service: https://github.com/revaturelabs/rss-evaluation-service
-- Inventory Service: https://github.com/revaturelabs/rss-inventory-service
-- Cart Service: https://github.com/revaturelabs/rss-cart-service
