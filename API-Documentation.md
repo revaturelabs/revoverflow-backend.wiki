@@ -29,4 +29,5 @@ lastName-string
 ```
 
 **ERD:** <br />
-https://github.com/revaturelabs/revoverflow-frontend/blob/master/src/logo/rev-overflow-ERD.PNG
+<img src="https://github.com/revaturelabs/revoverflow-frontend/blob/master/src/logo/rev-overflow-ERD.PNG">
+</p>
