@@ -24,7 +24,4 @@ description here<br /><br />
 **Spring Security / Swagger**:<br /><br />
 In the WebSecurityConfig, the logic implementation has a known issue that deals with the Swagger URL/URI. The known issue that is found and can be a bug in the application is that the Spring Security does not allow Swagger to pass through without Token. When going into the Production and Deployment phase, the Swagger API should be protected / blocked off to not allow accessibility. 
 
-**RSS:**<br /><br />
-endpoint here:<br />
-description here<br /><br />
 
