@@ -1,4 +1,3 @@
-Filler text here<br /><br />
 
 **How to test with spring security**<br />
 Since implementing Spring Security, testing was a challenge on its own. While applying the @PreAuthorize annotations to each API Endpoints, and also encoding ```hasAuthority```, the Testing stage must also implement the credentials in as a mock version. 
