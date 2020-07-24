@@ -11,6 +11,15 @@ to do the following to the code:
 3. Check to make sure the accepted id matches with a corresponding id on the answer table
 4. Set the accepted answer id.<br /><br />
 
+endpoint here:<br />
+Return timestamp with date.<br /><br />
+
+endpoint here:<br />
+description here<br /><br />
+
+endpoint here:<br />
+description here<br /><br />
+
 **Security**:<br /><br />
 endpoint here:<br />
 description here<br /><br />
