@@ -1,8 +1,5 @@
 ## Future API implementations
 
-### Topic Here:<br />
-full description here with details<br /><br />
-
 ### EC2 and RDS Instance:<br />
 Plans to implement an RDS and EC2 instance for a fully functional database for deployment. Please refer to the project manager (probably Kenny) for further guidance.<br /><br />
 
