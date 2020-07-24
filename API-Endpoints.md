@@ -27,17 +27,27 @@ Full description here
 
 GetQuestionByQuestionId 
 ```
-Full description here
+To utilize the JPA Repository and all it has to offer this endpoint 
+was modified to be named - GetQuestionById. 
+For this particular endpoint the Question Repository will find the Question by it's 
+Question ID. If the Question exists it will return the question. If the question
+does not exist, a 404 NOT_FOUND HTTP Status will be returned.
+
 ```
 
 GetAnswersByQuestionId 
 ```
-Full description here
+For this endpoint the Answer Repository will retrieve the Answer associated 
+with a paricular Question ID.
 ```
 
 GetAnswerByAnswerId 
 ```
-Full description here
+To utilize the JPA Repository and all it has to offer this endpoint 
+was modified to be named - GetAnswerById. 
+For this particular endpoint the Answer Repository will find the Answer by it's 
+Answer ID. If the Answer exists it will return the answer. If the answer
+does not exist, a 404 NOT_FOUND HTTP Status will be returned. 
 ```
 
 GetUserById 
