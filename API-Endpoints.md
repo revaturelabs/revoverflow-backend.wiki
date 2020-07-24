@@ -44,12 +44,18 @@ does not exist, a 404 NOT_FOUND HTTP Status will be returned.
 
 GetAnswersByQuestionId 
 ```
+getAnswerByQuestionId()
+http://localhost:8080/answers/{questionId} returns answer with specified question id
+
 For this endpoint the Answer Repository will retrieve the Answer associated 
-with a paricular Question ID.
+with a particular Question ID.
 ```
 
 GetAnswerByAnswerId 
 ```
+getAnswerById()
+http://localhost:8080/answers/id/1 returns answer where id=1
+
 To utilize the JPA Repository and all it has to offer this endpoint 
 was modified to be named - GetAnswerById. 
 For this particular endpoint the Answer Repository will find the Answer by it's 
