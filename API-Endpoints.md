@@ -2,22 +2,26 @@ List of current application endpoints:<br /><br />
 
 GetQuestionsByUserId   
 ```
-Full description here
+getAllQuestionsByUserId()
+http://localhost:8080/questions/user/1   gets all the questions for user 1
 ```
 
 GetRecentQuestions  
 ```
-Full description here
+getAllQuestions()
+http://localhost:8080/questions returns a list of all questions
 ```
 
 GetAnswersByUserId   
 ```
-Full description here
+getAllAnswersByUserId()
+http://localhost:8080/answers/user/1 this gets all the answers posted by a user with id = 1
 ```
 
 GetUnconfirmedQuestions 
 ```
-Full description here
+getAllQuestionsByStatus()
+http://localhost:8080/questions/status/false  this returns a list of all questions that have not been confirmed
 ```
 
 GetUserInformationByUserId 
