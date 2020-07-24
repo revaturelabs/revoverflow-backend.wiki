@@ -1,5 +1,6 @@
-**Swagger API Documentation:** http://localhost:8080/swagger-ui.html
-
+**Swagger API Documentation:** 
+1. Start SpringBoot Application
+2. view in browser: http://localhost:8080/swagger-ui.html
 
 ### Environment Variables<br /><br />
 
