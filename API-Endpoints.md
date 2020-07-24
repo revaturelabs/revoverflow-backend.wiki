@@ -31,6 +31,9 @@ Full description here
 
 GetQuestionByQuestionId 
 ```
+getQuestionById()
+http://localhost:8080/questions/id/1 returns question where id=1
+
 To utilize the JPA Repository and all it has to offer this endpoint 
 was modified to be named - GetQuestionById. 
 For this particular endpoint the Question Repository will find the Question by it's 
