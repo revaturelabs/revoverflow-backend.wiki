@@ -4,7 +4,7 @@ Welcome to the revoverflow-backend wiki!
 
 * [Getting Started](https://github.com/revaturelabs/revoverflow-backend/wiki/Getting-Started)
 * [H2: Console Access](https://github.com/revaturelabs/revoverflow-backend/wiki/H2-Console-Access)
-* [H2: insert data on initialization](https://github.com/revaturelabs/revoverflow-backend/wiki/H2-insert-data-on-initialization)
+* [H2: insert data on initialization](https://github.com/revaturelabs/revoverflow-backend/wiki/H2-Data-Initialization)
 * [Spring Security using JWTs](https://github.com/revaturelabs/revoverflow-backend/wiki/Security)
 * [API Endpoints](https://github.com/revaturelabs/revoverflow-backend/wiki/API-Endpoints)
 * [JUnit Testing](https://github.com/revaturelabs/revoverflow-backend/wiki/Testing)
