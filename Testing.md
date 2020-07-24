@@ -1,7 +1,7 @@
 Filler text here<br /><br />
 
 -How to test with spring security<br />
--how to test http request with MVC<br />
+-how to use test MVC<br />
 
 Test Controllers:<br /><br />
 
