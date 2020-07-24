@@ -18,14 +18,14 @@ Rss data response:
 ```
 ```
 Account entity:
-userId-int
-RSSAccountId -int
-points-int
-admin-boolean
-profile picture - (Stored as a blob, can be null)
-email-string
-firstName-string
-lastName-string
+&nbsp;userId-int
+&nbsp;RSSAccountId -int
+&nbsp;points-int
+&nbsp;admin-boolean
+&nbsp;profile picture - (Stored as a blob, can be null)
+&nbsp;email-string
+&nbsp;firstName-string
+&nbsp;lastName-string
 ```
 
 **ERD:** <br />
