@@ -1,6 +1,6 @@
 Filler text here<br /><br />
 
-**How to test with spring security<br />
+**How to test with spring security**<br />
 Since implementing Spring Security, testing was a challenge on its own. While applying the @PreAuthorize annotations to each API Endpoints, and also encoding ```hasAuthority```, the Testing stage must also implement the credentials in as a mock version. 
 
 -how to use test MVC<br />
@@ -30,7 +30,7 @@ public void will_return_user_with_a_status_of_200() throws Exception
 
 ```
 
-Test Controllers:<br /><br />
+Test Services / Config:<br /><br />
 
 **JWTUtil Tests**<br />
 For the testing purpose of the JwtUtilTest, this Test file would run tests that would Mock the method of generating a JWT Token. What should be tested are:
