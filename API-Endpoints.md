@@ -97,6 +97,7 @@ as well.
 
 UpdateQuestionAcceptedAnswerId 
 ```
+http://localhost:8080/questions
 This endpoint updates the AcceptedId on the Questions table. 
 This indicates that the user who posted the question has accepted 
 an answer as the best one.
@@ -104,6 +105,7 @@ an answer as the best one.
 
 UpdateQuestionStatus
 ```
+http://localhost:8080/questions/status
 This endpoint updates the Status on the question from 'false' to 'true'. 
 Indicating an admin finds the answer chosen for the question acceptable. 
 After doing a null check on the acceptedId, there is a check to make sure 
