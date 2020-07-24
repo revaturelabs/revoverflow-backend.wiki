@@ -13,13 +13,13 @@ Improving testing Error and Exception Handling would produce better results for 
 
 Before heading towards the Production Phase or Deployment Phase, the Swagger UI documentation should be removed from exposed API endpoints in the WebSecurityConfig file. Swagger API Documentation is mainly used for the Development Phase of the project for correctly implementing the methods when running the application. 
 
-### EC2 and RDS Instance:<br />
+### EC2 and RDS Instance For Main Server:<br />
 Plans to implement an RDS and EC2 instance for a fully functional database for deployment. Please refer to the project manager (probably Kenny) for further guidance.<br /><br />
 
 ### Up Votes:<br />
 Apply an up vote system to answers, allowing associates to add their input on which answers they think best answers the question.<br /><br />
 
-### Delete post:<br />
+### Delete Post:<br />
 As an Admin, you should be able to remove a question/response to a question to reduce the clutter of similar questions/responses.<br /><br />
 
 ### Notifications:<br />
